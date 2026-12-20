@@ -1,0 +1,13 @@
+{
+  "name": "islandlink",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "IslandLink web application imported from islandlinksuite/islandlink.",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node --check server.js",
+    "start": "node server.js",
+    "lint": "node --check server.js"
+  }
+}
